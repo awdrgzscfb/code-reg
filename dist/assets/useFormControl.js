@@ -1,0 +1,1 @@
+import{N as e,Ot as t,a as n}from"./createLucideIcon.js";function r(r){return e(()=>t(r)?!!n(r)?.closest(`form`):!0)}export{r as t};

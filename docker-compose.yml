@@ -1,0 +1,15 @@
+services:
+  codex-reg:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: codex-reg
+    restart: unless-stopped
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./config.json:/app/config.json
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      TZ: Asia/Shanghai

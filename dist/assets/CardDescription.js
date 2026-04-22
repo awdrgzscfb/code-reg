@@ -1,0 +1,1 @@
+import{At as e,B as t,L as n,Mt as r,et as i,rt as a}from"./createLucideIcon.js";import{B as o}from"./api.js";var s=t({__name:`CardDescription`,props:{class:{type:[Boolean,null,String,Object,Array]}},setup(t){let s=t;return(t,c)=>(i(),n(`p`,{class:r(e(o)(`text-sm text-muted-foreground`,s.class))},[a(t.$slots,`default`)],2))}});export{s as t};
